@@ -189,3 +189,7 @@ ban-relative-imports = "all"
     "E402",  # Allow imports not at the top of the file (needed for certain __init__ patterns)
     "F405",  # Allow undefined names from wildcard imports (common in __init__ files)
 ]
+"dspy/propose/dataset_summary_generator.py" = [
+    "D204",  # Allow implicit string concatenation in docstrings (Ruff fix introduces syntax error)
+    "FURB110", # Allow implicit string concatenation in docstrings
+]
