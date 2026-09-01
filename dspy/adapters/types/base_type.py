@@ -12,7 +12,7 @@ CUSTOM_TYPE_END_IDENTIFIER = "<<CUSTOM-TYPE-END-IDENTIFIER>>"
 class Type(pydantic.BaseModel):
     """Base class to support creating custom types for DSPy signatures.
 
-    This is the parent class of DSPy custom types, e.g, dspy.Image. Subclasses must implement the `format` method to
+    This is the parent class of DSPy custom types, e.g., dspy.Image. Subclasses must implement the `format` method to
     return a list of dictionaries (same as the Array of content parts in the OpenAI API user message's content field).
 
     Example:
