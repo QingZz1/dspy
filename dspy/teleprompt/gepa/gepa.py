@@ -21,6 +21,8 @@ AUTO_RUN_SETTINGS = {
     "heavy": {"n": 18},
 }
 
+from typing import Dict, List, Optional, Set, Union
+
 class GEPAFeedbackMetric(Protocol):
     def __call__(
         gold: Example,
