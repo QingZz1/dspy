@@ -51,7 +51,8 @@ class MultiGPUConfig(TypedDict):
 
 
 def infer_data_format(adapter: Adapter) -> str:
-    if isinstance(adapter, dspy.ChatAdapter):
+    if isinstance(adapter, ChatAdapter):
+        return TrainDataFormat.CHAT
         return TrainDataFormat.CHAT
     raise ValueError(f"Could not infer the data format for: {adapter}")
 
