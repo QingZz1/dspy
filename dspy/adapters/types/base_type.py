@@ -65,7 +65,7 @@ class Type(pydantic.BaseModel):
         formatted = self.format()
         if isinstance(formatted, list):
             try:
-                str_rep = json.dumps(formatted)
+                str_rep = repr(formatted)
             except TypeError:
                 str_rep = formatted
             return f"{CUSTOM_TYPE_START_IDENTIFIER}{str_rep}{CUSTOM_TYPE_END_IDENTIFIER}"
